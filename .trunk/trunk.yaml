@@ -23,6 +23,7 @@ lint:
       commands:
         - name: upgrade
           enabled: true
+          cache_results: false
   disabled:
     - bandit
     - dart
@@ -31,7 +32,7 @@ lint:
   enabled:
     - actionlint@1.7.12
     - black@26.10.1
-    - checkov@3.4.11
+    - checkov@3.4.14
     - cspell@10.6.0
     - git-diff-check
     - isort@9.0.2
@@ -43,7 +44,7 @@ lint:
     - prettier@3.10.1
     - ruff@0.17.6
     - shellcheck@0.11.0
-    - shfmt@3.14.1
+    - shfmt@3.15.0
     - svgo@4.1.0
     - swiftformat@0.64.7
     - trufflehog@3.100.1
