@@ -27,4 +27,7 @@ flutter:
     - assets/audio/
     - assets/images/
 
+import_sorter:
+  emojis: true
+
 scripts: merry.yaml
