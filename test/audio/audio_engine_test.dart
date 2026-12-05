@@ -36,6 +36,7 @@ void main() {
     expect(soloud.kind, VisualizationKind.fft);
     expect(soloud.channel, VisualizationChannel.merged);
     expect(soloud.smoothing, 0.6);
+    expect(soloud.smoothingAttack, 0.6);
   });
 
   test('maps streamed FFT bins to bands only when a frame advances', () async {
@@ -384,6 +385,7 @@ class _FakeSoLoud implements SoLoud {
   VisualizationKind? kind;
   int? channel;
   double? smoothing;
+  double? smoothingAttack;
   bool? looping;
   Exception? loadError;
   Completer<void>? loadBarrier;
@@ -432,8 +434,9 @@ class _FakeSoLoud implements SoLoud {
   }
 
   @override
-  void setFftSmoothing(double smooth) {
+  void setFftSmoothing(double smooth, {double attack = 0.0}) {
     smoothing = smooth;
+    smoothingAttack = attack;
   }
 
   @override

@@ -53,7 +53,7 @@ class AudioEngine {
     );
     // Smooth SoLoud's own FFT windowing a touch; we do the musical
     // smoothing ourselves in [update].
-    _soloud.setFftSmoothing(0.6);
+    _soloud.setFftSmoothing(0.6, attack: 0.6);
   }
 
   Future<void> playAsset(String assetPath) async {
