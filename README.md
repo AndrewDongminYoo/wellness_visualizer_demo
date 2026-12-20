@@ -34,7 +34,7 @@ wellness app needs the opposite, and that constraint shaped three decisions:
 
 ## Architecture
 
-```
+```log
 flutter_soloud (playback + realtime FFT)
         │
   AudioEngine ── 256-bin FFT → bass/mid/treble/energy (smoothed Bands)

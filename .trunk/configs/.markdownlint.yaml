@@ -54,6 +54,9 @@ MD031: false
 MD032: false
 # no-inline-html - Inline HTML
 #MD033: false
+# The README centers its demo GIF at a fixed width, which Markdown cannot express.
+MD033:
+  allowed_elements: [img, p]
 # no-bare-urls - Bare URL used
 MD034: false
 # hr-style - Horizontal rule style
