@@ -467,6 +467,8 @@ class _FakeSoLoud implements SoLoud {
     int? loopingStartOffsetAt,
     int? loopingEndOffsetAt,
     double scale = 1,
+    Duration fadeIn = Duration.zero,
+    PreservePitchMode? preservePitch,
   }) {
     if (!_initialized) throw const SoLoudNotInitializedException();
     this.looping = looping;
@@ -477,7 +479,10 @@ class _FakeSoLoud implements SoLoud {
   }
 
   @override
-  Future<void> stop(SoundHandle handle) async {
+  Future<void> stop(
+    SoundHandle handle, {
+    Duration fadeOut = Duration.zero,
+  }) async {
     stoppedHandles.add(handle);
     activeHandles.remove(handle);
   }
